@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="44" viewBox="0 0 860 44" role="img" aria-label="Construyendo webs rápidas y herramientas que se usan de verdad">
+  <style>
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    .cur { animation: blink 1s step-end infinite; }
+    
+      @keyframes l0 {
+        0%, 28.33% { opacity: 1; transform: translateY(0); }
+        33.33%, 97% { opacity: 0; transform: translateY(-4px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      .t0 { animation: l0 12s ease-in-out infinite; }
+
+      @keyframes l1 {
+        0%, 33.23% { opacity: 0; transform: translateY(4px); }
+        36.33%, 61.67% { opacity: 1; transform: translateY(0); }
+        66.67%, 100% { opacity: 0; transform: translateY(-4px); }
+      }
+      .t1 { animation: l1 12s ease-in-out infinite; }
+
+      @keyframes l2 {
+        0%, 66.57% { opacity: 0; transform: translateY(4px); }
+        69.67%, 95.00% { opacity: 1; transform: translateY(0); }
+        100.00%, 100% { opacity: 0; transform: translateY(-4px); }
+      }
+      .t2 { animation: l2 12s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .cur { animation: none; }
+      .t0 { animation: none; opacity: 1; }
+      .t1, .t2 { animation: none; opacity: 0; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="43" rx="10" fill="#141923" stroke="#232833" stroke-width="1"/>
+  <text class="t0" x="430" y="27" text-anchor="middle" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c4c7ce"><tspan fill="#5b93d6" font-weight="600">&gt;_</tspan> Construyendo webs rápidas y herramientas que se usan de verdad<tspan class="cur" fill="#5b93d6"> ▋</tspan></text>
+    <text class="t1" x="430" y="27" text-anchor="middle" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c4c7ce"><tspan fill="#5b93d6" font-weight="600">&gt;_</tspan> Astro · Three.js · GSAP · Python · automatizaciones en GitHub Actions<tspan class="cur" fill="#5b93d6"> ▋</tspan></text>
+    <text class="t2" x="430" y="27" text-anchor="middle" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c4c7ce"><tspan fill="#5b93d6" font-weight="600">&gt;_</tspan> Foco en rendimiento, detalle visual y cero dependencias innecesarias<tspan class="cur" fill="#5b93d6"> ▋</tspan></text>
+</svg>
