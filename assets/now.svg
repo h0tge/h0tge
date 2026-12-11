@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="172" viewBox="0 0 860 172" role="img" aria-label="Actividad reciente en GitHub">
   <rect x="0.5" y="0.5" width="859" height="171" rx="14" fill="#141923" stroke="#232833" stroke-width="1"/>
   <text x="24" y="30" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#5b93d6">ÚLTIMOS PUSHES EN GITHUB</text>
-  <text x="836" y="30" text-anchor="end" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5f6675">auto-actualizado · 10 dic 2026</text>
+  <text x="836" y="30" text-anchor="end" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5f6675">auto-actualizado · 11 dic 2026</text>
   <line x1="24" y1="40" x2="836" y2="40" stroke="#232833" stroke-width="1"/>
   
       <g>
         <circle cx="30" cy="57" r="4.5" fill="#f1e05a"/>
-        <text x="44" y="61" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#e9e6dd">portfolio</text>
-        <text x="235" y="61" font-family="'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c4c7ce">Casos: capítulo Resultado al final; arreglar chat de Mercados y…</text>
-        <text x="836" y="61" text-anchor="end" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8f949e">hace 10 h</text>
+        <text x="44" y="61" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#e9e6dd">ts6-volume-modify</text>
+        <text x="235" y="61" font-family="'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c4c7ce">update to TeamSpeak 6.0.0-beta5.3 (v1.5.3)</text>
+        <text x="836" y="61" text-anchor="end" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8f949e">hace 3 h</text>
       </g><line x1="24" y1="78" x2="836" y2="78" stroke="#232833" stroke-width="1"/>
       <g>
-        <circle cx="30" cy="97" r="4.5" fill="#3572a5"/>
-        <text x="44" y="101" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#e9e6dd">cs-discord-updates</text>
-        <text x="235" y="101" font-family="'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c4c7ce">chore: update notifier state</text>
+        <circle cx="30" cy="97" r="4.5" fill="#f1e05a"/>
+        <text x="44" y="101" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#e9e6dd">portfolio</text>
+        <text x="235" y="101" font-family="'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c4c7ce">Casos: capítulo Resultado al final; arreglar chat de Mercados y…</text>
         <text x="836" y="101" text-anchor="end" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8f949e">ayer</text>
       </g><line x1="24" y1="118" x2="836" y2="118" stroke="#232833" stroke-width="1"/>
       <g>
-        <circle cx="30" cy="137" r="4.5" fill="#f1e05a"/>
-        <text x="44" y="141" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#e9e6dd">ts6-volume-modify</text>
-        <text x="235" y="141" font-family="'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c4c7ce">allow injected script under beta5.2 Content-Security-Policy via…</text>
-        <text x="836" y="141" text-anchor="end" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8f949e">hace 7 días</text>
+        <circle cx="30" cy="137" r="4.5" fill="#3572a5"/>
+        <text x="44" y="141" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#e9e6dd">cs-discord-updates</text>
+        <text x="235" y="141" font-family="'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c4c7ce">chore: update notifier state</text>
+        <text x="836" y="141" text-anchor="end" font-family="'Azeret Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8f949e">hace 2 días</text>
       </g>
 </svg>
